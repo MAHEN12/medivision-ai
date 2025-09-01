@@ -1,0 +1,639 @@
+# MediVision AI - Comprehensive .gitignore
+
+# =============================================================================
+# OPERATING SYSTEM FILES
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.fseventsd
+.TemporaryItems
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.nfs*
+
+# =============================================================================
+# PYTHON & BACKEND
+# =============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+.ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# =============================================================================
+# NODE.JS & FRONTEND
+# =============================================================================
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Build outputs
+build/
+dist/
+.next/
+out/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# Bower dependency directory
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons
+build/Release
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# =============================================================================
+# AI/ML & DATA FILES
+# =============================================================================
+
+# PyTorch Models & Checkpoints
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+checkpoints/
+models/saved/
+weights/
+trained_models/
+
+# TensorFlow
+*.pb
+*.h5
+*.hdf5
+saved_model/
+tf_logs/
+tensorboard_logs/
+
+# Datasets & Training Data
+data/raw/
+data/processed/
+data/external/
+datasets/
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# Medical Images & DICOM Files
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.nrrd
+*.mnc
+
+# Image Files (ALL FORMATS)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.webp
+*.svg
+*.ico
+*.psd
+*.ai
+*.eps
+*.raw
+*.cr2
+*.nef
+*.orf
+*.sr2
+*.heic
+*.heif
+
+# Video Files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.mkv
+*.m4v
+*.3gp
+
+# Audio Files
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+*.wma
+*.m4a
+
+# Medical Report Files
+reports/raw/
+reports/processed/
+*.pdf
+*.docx
+*.doc
+*.rtf
+*.txt
+
+# Experiment Tracking
+wandb/
+mlruns/
+.mlflow/
+experiments/
+logs/
+tb_logs/
+lightning_logs/
+
+# Annotation Files
+annotations/
+labels/
+masks/
+*.xml
+*.yaml
+*.yml
+
+# Model Artifacts
+artifacts/
+outputs/
+results/
+predictions/
+
+# =============================================================================
+# DATABASES
+# =============================================================================
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+# PostgreSQL
+*.sql
+*.dump
+
+# Redis
+dump.rdb
+
+# MongoDB
+*.bson
+
+# =============================================================================
+# DOCKER & CONTAINERS
+# =============================================================================
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+.docker/
+
+# Kubernetes
+*.kubeconfig
+
+# =============================================================================
+# CLOUD & DEPLOYMENT
+# =============================================================================
+
+# AWS
+.aws/
+*.pem
+
+# Google Cloud
+*.json
+gcp-key.json
+service-account.json
+
+# Azure
+*.publishsettings
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+*.tfvars.json
+
+# Ansible
+*.retry
+inventory/
+
+# Helm
+charts/*.tgz
+
+# =============================================================================
+# ENVIRONMENT & SECRETS
+# =============================================================================
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.staging
+*.env
+
+# API Keys & Secrets
+secrets/
+credentials/
+*.key
+*.crt
+*.p12
+*.pfx
+config/secrets.json
+
+# =============================================================================
+# DEVELOPMENT TOOLS
+# =============================================================================
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.metadata
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains IDEs
+.idea/*
+*.iws
+*.iml
+*.ipr
+
+# =============================================================================
+# LOGS & TEMPORARY FILES
+# =============================================================================
+
+# Log Files
+*.log
+logs/
+log/
+*.out
+*.err
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*~
+
+# Cache Files
+.cache/
+*.cache
+__pycache__/
+
+# =============================================================================
+# TESTING
+# =============================================================================
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+nosetests.xml
+coverage.xml
+
+# =============================================================================
+# DOCUMENTATION
+# =============================================================================
+
+# Documentation builds
+docs/_build/
+docs/.doctrees/
+.sphinx/
+
+# =============================================================================
+# MEDICAL AI SPECIFIC
+# =============================================================================
+
+# Medical Datasets
+data/nih_chest_xray/
+data/mimic_cxr/
+data/chexpert/
+data/padchest/
+data/rsna_pneumonia/
+data/covid_19/
+data/brain_mri/
+data/skin_lesions/
+data/pathology_slides/
+data/blood_cells/
+data/eye_fundus/
+
+# Trained Models by Category
+models/medical_imaging/
+models/normal_image/
+models/report_nlp/
+models/enhancement/
+models/detection/
+models/segmentation/
+models/classification/
+
+# Clinical Data
+clinical_data/
+patient_data/
+anonymized_data/
+phi_data/
+
+# DICOM Processing
+dicom_cache/
+dicom_temp/
+converted_images/
+
+# Report Processing
+extracted_text/
+processed_reports/
+summarized_reports/
+
+# Model Outputs
+enhanced_images/
+detection_results/
+segmentation_masks/
+classification_scores/
+report_summaries/
+
+# Performance Metrics
+evaluation_results/
+benchmark_reports/
+clinical_validation/
+reader_studies/
+
+# Regulatory Documentation
+regulatory/
+fda_submission/
+clinical_trials/
+validation_studies/
+
+# =============================================================================
+# RESEARCH & EXPERIMENTS
+# =============================================================================
+
+# Research Notebooks
+research/experiments/
+research/archived/
+research/draft/
+
+# Paper Drafts
+papers/draft/
+papers/submitted/
+manuscripts/
+
+# Conference Materials
+conferences/presentations/
+conferences/posters/
+
+# =============================================================================
+# MONITORING & ANALYTICS
+# =============================================================================
+
+# Monitoring
+prometheus_data/
+grafana_data/
+monitoring_logs/
+
+# Analytics
+analytics_data/
+usage_metrics/
+performance_metrics/
+
+# =============================================================================
+# SAMPLE & DEMO DATA (KEEP SMALL SAMPLES)
+# =============================================================================
+
+# Allow small demo files but exclude large datasets
+!sample_data/demo.jpg
+!sample_data/example_report.pdf
+!sample_data/test_xray_small.png
+
+# But still exclude large sample directories
+sample_data/large/
+demo_data/full_dataset/
