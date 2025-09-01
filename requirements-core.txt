@@ -1,0 +1,97 @@
+# MediVision AI - Core Requirements for M3 Max MacBook Pro
+# Essential packages only for testing and development
+# Optimized for Apple Silicon with Metal Performance Shaders
+
+# ========================================
+# ESSENTIAL DEEP LEARNING (M3 OPTIMIZED)
+# ========================================
+
+# PyTorch (Apple Silicon with MPS support)
+torch>=2.0.0  # No upper constraint for M3 compatibility
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Medical imaging ML
+monai[all]>=1.3.0
+
+# Vision Transformers
+transformers>=4.30.0
+einops>=0.6.0
+timm>=0.9.0
+
+# ========================================
+# CORE SCIENTIFIC COMPUTING
+# ========================================
+
+# Scientific libraries (Apple Accelerate optimized)
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+
+# ========================================
+# IMAGE PROCESSING
+# ========================================
+
+# Essential image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+
+# Medical imaging formats
+pydicom>=2.4.0
+SimpleITK>=2.2.0
+nibabel>=5.1.0
+
+# ========================================
+# VISUALIZATION
+# ========================================
+
+# Basic plotting
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ========================================
+# UTILITIES
+# ========================================
+
+# Essential utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+psutil>=5.9.0
+
+# ========================================
+# TESTING
+# ========================================
+
+# Basic testing
+pytest>=7.4.0
+
+# ========================================
+# JUPYTER (FOR RESEARCH)
+# ========================================
+
+# Jupyter environment
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# ========================================
+# M3 MAX SPECIFIC OPTIMIZATIONS
+# ========================================
+
+# High-performance computing for M3 Max
+numba>=0.58.0  # JIT compilation optimized for ARM64
+
+# ========================================
+# INSTALLATION NOTES FOR M3 MAX
+# ========================================
+
+# Your M3 Max advantages:
+# ✅ Metal Performance Shaders: PyTorch will automatically use MPS backend
+# ✅ 64GB RAM: Can run all models simultaneously 
+# ✅ Unified Memory: GPU and CPU share memory pool efficiently
+# ✅ 16 cores: Excellent for parallel data processing
+# ✅ Apple Accelerate: NumPy/SciPy use optimized BLAS/LAPACK
+
+# Expected installation size: ~2-3GB
+# Perfect for testing all 20+ AI models on Apple Silicon!
